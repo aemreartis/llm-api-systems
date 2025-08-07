@@ -1,0 +1,105 @@
+CRM SİSTEMİ - İLAN EKLEME REHBERİ
+
+YENİ İLAN EKLEME İŞLEMİ:
+
+1. Ana Menüden Erişim:
+   - Sol menüden "İlan Yönetimi" sekmesine tıklayın
+   - Veya üst menüden "İlanlar" butonuna tıklayın
+
+2. Yeni İlan Ekleme:
+   - İlan listesi sayfasında sağ üstteki "Yeni İlan Ekle" butonuna tıklayın
+   - Veya kısayol olarak Ctrl+I tuş kombinasyonunu kullanın
+
+3. İlan Bilgilerini Girme:
+   ZORUNLU ALANLAR:
+   - İlan Başlığı: İş pozisyonunun adı (örn: "Yazılım Geliştirici")
+   - Şirket Adı: İlanı veren şirketin adı
+   - İlan Kategorisi: İş türü (Tam Zamanlı, Yarı Zamanlı, Staj vb.)
+   - Lokasyon: İş yeri konumu (şehir, ilçe)
+   - Maaş Aralığı: Ücret bilgisi (opsiyonel: "Gizli" seçeneği)
+   - İlan Açıklaması: Detaylı iş tanımı ve gereksinimler
+
+   OPSİYONEL ALANLAR:
+   - Deneyim Seviyesi: Junior, Mid-level, Senior
+   - Eğitim Seviyesi: Lise, Üniversite, Yüksek Lisans
+   - Beceriler: Gerekli teknik beceriler
+   - İletişim Kişisi: İlanla ilgili sorular için
+   - Son Başvuru Tarihi: Başvuru kapanış tarihi
+   - Etiketler: Arama için anahtar kelimeler
+
+4. İlan Detayları:
+   İŞ TANIMI BÖLÜMÜ:
+   - Pozisyonun genel açıklaması
+   - Sorumluluklar ve görevler
+   - Çalışma koşulları
+   - Kariyer fırsatları
+
+   GEREKSİNİMLER BÖLÜMÜ:
+   - Eğitim gereksinimleri
+   - Deneyim süresi
+   - Teknik beceriler
+   - Kişisel özellikler
+
+5. Kaydetme İşlemi:
+   - Tüm bilgileri girdikten sonra "Kaydet" butonuna tıklayın
+   - Başarılı kayıt durumunda yeşil onay mesajı görünecek
+   - İlan otomatik olarak aktif ilanlar listesine eklenecek
+
+6. İlan Durumları:
+   - Aktif: Yayında olan ilanlar
+   - Taslak: Henüz yayınlanmamış ilanlar
+   - Kapalı: Başvuru süresi dolmuş ilanlar
+   - Arşiv: Eski ilanlar
+
+7. İlan Düzenleme:
+   - İlan listesinde ilgili ilanın yanındaki "Düzenle" butonuna tıklayın
+   - Bilgileri güncelleyin ve "Güncelle" butonuna tıklayın
+   - Değişiklikler anında yayına yansıyacaktır
+
+8. İlan Yayınlama/Yayından Kaldırma:
+   - Aktif ilanları yayından kaldırmak için "Kapat" butonunu kullanın
+   - Kapalı ilanları tekrar yayınlamak için "Aktif Et" butonunu kullanın
+   - Taslak ilanları yayınlamak için "Yayınla" butonunu kullanın
+
+9. İlan Arama ve Filtreleme:
+   - Üst kısımdaki arama kutusuna başlık, şirket veya lokasyon yazın
+   - Kategori filtresini kullanarak ilanları gruplandırın
+   - Tarih filtresi ile son eklenen ilanları görün
+   - Durum filtresi ile aktif/kapalı ilanları ayırın
+
+10. Başvuru Yönetimi:
+    - İlan detay sayfasında "Başvurular" sekmesini görün
+    - Gelen başvuruları listeleyin ve değerlendirin
+    - Başvuru durumlarını güncelleyin (İncelendi, Görüşme, Kabul, Red)
+    - Başvuru sahiplerine e-posta gönderin
+
+11. İlan İstatistikleri:
+    - İlan görüntülenme sayısı
+    - Başvuru sayısı
+    - Başvuru kaynakları (web sitesi, sosyal medya vb.)
+    - Başvuru kalitesi analizi
+
+12. Toplu İşlemler:
+    - Birden fazla ilanı seçmek için checkbox'ları kullanın
+    - "Toplu Durum Değiştir" ile ilanları kapatın/aktif edin
+    - "Toplu Kopyala" ile benzer ilanlar oluşturun
+
+ÖNEMLİ NOTLAR:
+- İlan başlığı net ve açıklayıcı olmalıdır
+- Maaş bilgisi girilirken "Gizli" seçeneği kullanılabilir
+- Son başvuru tarihi belirtilmelidir
+- İlan açıklaması detaylı ve profesyonel olmalıdır
+- Etiketler arama optimizasyonu için önemlidir
+
+HATA DURUMLARI:
+- "İlan başlığı boş" hatası: Başlık alanını doldurun
+- "Geçersiz tarih" hatası: Tarih formatını kontrol edin
+- "Dosya boyutu aşımı" hatası: Eklenen dosyaları küçültün
+- "Karakter sınırı" hatası: Açıklama metnini kısaltın
+
+İPUÇLARI:
+- İlanları düzenli olarak güncelleyin
+- Başvuru sürelerini takip edin
+- Başvuru sahiplerine hızlı geri bildirim verin
+- İlan performansını analiz edin
+- Başarılı ilan formatlarını tekrar kullanın 

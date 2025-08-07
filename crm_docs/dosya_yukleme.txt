@@ -1,0 +1,133 @@
+CRM SİSTEMİ - DOSYA YÜKLEME REHBERİ
+
+DOSYA YÜKLEME İŞLEMİ:
+
+1. Ana Menüden Erişim:
+   - Sol menüden "Dosya Yönetimi" sekmesine tıklayın
+   - Veya üst menüden "Dosyalar" butonuna tıklayın
+   - Veya herhangi bir sayfada "Dosya Ekle" butonunu kullanın
+
+2. Yeni Dosya Yükleme:
+   - Dosya listesi sayfasında sağ üstteki "Dosya Yükle" butonuna tıklayın
+   - Veya kısayol olarak Ctrl+U tuş kombinasyonunu kullanın
+   - Veya dosyaları sürükleyip bırakın (Drag & Drop)
+
+3. Dosya Seçimi:
+   DESTEKLENEN DOSYA TÜRLERİ:
+   - Belgeler: PDF, DOC, DOCX, TXT, RTF
+   - Resimler: JPG, JPEG, PNG, GIF, BMP
+   - Tablolar: XLS, XLSX, CSV
+   - Sunumlar: PPT, PPTX
+   - Arşivler: ZIP, RAR, 7Z
+   - Diğer: XML, JSON, HTML
+
+   DOSYA BOYUTU LİMİTLERİ:
+   - Maksimum dosya boyutu: 50 MB
+   - Toplam yükleme limiti: 500 MB
+   - Aynı anda yüklenebilecek dosya sayısı: 10
+
+4. Dosya Bilgilerini Girme:
+   ZORUNLU ALANLAR:
+   - Dosya Adı: Otomatik olarak dosya adı alınır, değiştirilebilir
+   - Kategori: Dosya türü (Sözleşme, Fatura, Teklif, Rapor vb.)
+   - İlişkili Kayıt: Hangi müşteri/teklif/arayış ile ilgili
+
+   OPSİYONEL ALANLAR:
+   - Açıklama: Dosya hakkında detaylı bilgi
+   - Etiketler: Arama için anahtar kelimeler
+   - Gizlilik Seviyesi: Genel, Özel, Gizli
+   - Son Kullanma Tarihi: Dosyanın geçerlilik süresi
+
+5. Yükleme İşlemi:
+   - Dosyaları seçin veya sürükleyip bırakın
+   - Dosya bilgilerini doldurun
+   - "Yükle" butonuna tıklayın
+   - Yükleme ilerlemesi gösterilir
+   - Başarılı yükleme durumunda yeşil onay mesajı görünecek
+
+6. Dosya Durumları:
+   - Yükleniyor: Dosya yükleme aşamasında
+   - Aktif: Başarıyla yüklenmiş dosyalar
+   - Arşiv: Eski dosyalar
+   - Silinmiş: Çöp kutusuna taşınan dosyalar
+
+7. Dosya Düzenleme:
+   - Dosya listesinde ilgili dosyanın yanındaki "Düzenle" butonuna tıklayın
+   - Dosya adı, açıklama ve etiketleri güncelleyin
+   - "Güncelle" butonuna tıklayın
+
+8. Dosya İndirme:
+   - Dosya listesinde ilgili dosyanın yanındaki "İndir" butonuna tıklayın
+   - Veya dosya adına tıklayarak indirin
+   - Toplu indirme için birden fazla dosya seçin
+
+9. Dosya Paylaşma:
+   - Dosya detay sayfasında "Paylaş" butonuna tıklayın
+   - E-posta adreslerini girin
+   - Paylaşım linki oluşturun
+   - Paylaşım süresini belirleyin
+
+10. Dosya Arama ve Filtreleme:
+    - Üst kısımdaki arama kutusuna dosya adı, açıklama veya etiket yazın
+    - Kategori filtresini kullanarak dosyaları gruplandırın
+    - Tarih filtresi ile son yüklenen dosyaları görün
+    - Boyut filtresi ile belirli aralıktaki dosyaları filtreleyin
+    - Dosya türü filtresi ile belirli formatları seçin
+
+11. Dosya Önizleme:
+    - Resim dosyaları: Doğrudan önizleme
+    - PDF dosyaları: Tarayıcıda açma
+    - Metin dosyaları: İçerik önizleme
+    - Video dosyaları: Oynatıcıda açma
+
+12. Dosya Versiyonlama:
+    - Aynı dosyanın farklı versiyonlarını yükleyebilirsiniz
+    - Versiyon geçmişi görüntülenir
+    - Eski versiyonlara geri dönebilirsiniz
+    - Versiyon karşılaştırması yapabilirsiniz
+
+13. Toplu İşlemler:
+    - Birden fazla dosyayı seçmek için checkbox'ları kullanın
+    - "Toplu İndir" ile seçili dosyaları ZIP olarak indirin
+    - "Toplu Kategori Değiştir" ile kategorileri güncelleyin
+    - "Toplu Sil" ile seçili dosyaları çöp kutusuna taşıyın
+
+14. Dosya Güvenliği:
+    - Dosya şifreleme: Hassas dosyalar için
+    - Erişim kontrolü: Kimlerin görebileceği
+    - İndirme limiti: Kaç kez indirilebileceği
+    - Otomatik silme: Belirli süre sonra silme
+
+15. Dosya İstatistikleri:
+    - Toplam dosya sayısı
+    - Kategori bazında dağılım
+    - Boyut kullanımı
+    - En çok indirilen dosyalar
+    - Yükleme trendleri
+
+16. Otomatik Yedekleme:
+    - Dosyalar otomatik olarak yedeklenir
+    - Bulut depolama entegrasyonu
+    - Yedekleme geçmişi
+    - Geri yükleme seçenekleri
+
+ÖNEMLİ NOTLAR:
+- Dosya adları Türkçe karakter içerebilir
+- Büyük dosyalar için yükleme süresi uzun olabilir
+- İnternet bağlantınızın stabil olduğundan emin olun
+- Dosya türü ve boyut limitlerini kontrol edin
+- Hassas dosyalar için şifreleme kullanın
+
+HATA DURUMLARI:
+- "Dosya boyutu aşımı" hatası: Dosyayı küçültün veya sıkıştırın
+- "Desteklenmeyen dosya türü" hatası: Farklı format kullanın
+- "Yükleme başarısız" hatası: İnternet bağlantınızı kontrol edin
+- "Disk alanı yetersiz" hatası: Eski dosyaları silin
+
+İPUÇLARI:
+- Dosyaları kategorilere göre organize edin
+- Açıklayıcı dosya adları kullanın
+- Etiketleri etkin kullanın
+- Düzenli olarak eski dosyaları arşivleyin
+- Önemli dosyaları yedekleyin
+- Dosya paylaşım linklerini güvenli tutun 

@@ -1,0 +1,73 @@
+CRM SİSTEMİ - KİŞİ EKLEME REHBERİ
+
+YENİ KİŞİ EKLEME İŞLEMİ:
+
+1. Ana Menüden Erişim:
+   - Sol menüden "Kişi Yönetimi" sekmesine tıklayın
+   - Veya üst menüden "Kişiler" butonuna tıklayın
+
+2. Yeni Kişi Ekleme:
+   - Kişi listesi sayfasında sağ üstteki "Yeni Kişi Ekle" butonuna tıklayın
+   - Veya kısayol olarak Ctrl+N tuş kombinasyonunu kullanın
+
+3. Kişi Bilgilerini Girme:
+   ZORUNLU ALANLAR:
+   - Ad Soyad: Kişinin tam adını girin
+   - E-posta: Geçerli e-posta adresi (benzersiz olmalı)
+   - Telefon: İletişim telefon numarası
+   - Şirket: Çalıştığı şirket adı
+
+   OPSİYONEL ALANLAR:
+   - Pozisyon: İş unvanı (Müdür, Satış Temsilcisi vb.)
+   - Departman: Çalıştığı bölüm
+   - Adres: İş veya ev adresi
+   - Doğum Tarihi: Kişisel bilgi
+   - LinkedIn: Profil linki
+   - Notlar: Ek bilgiler
+
+4. Kaydetme İşlemi:
+   - Tüm bilgileri girdikten sonra "Kaydet" butonuna tıklayın
+   - Başarılı kayıt durumunda yeşil onay mesajı görünecek
+   - Kişi otomatik olarak kişi listesine eklenecek
+
+5. Kişi Kategorileri:
+   - Müşteri: Aktif müşteri olan kişiler
+   - Potansiyel: Gelecekte müşteri olabilecek kişiler
+   - Tedarikçi: Hizmet aldığınız kişiler
+   - Ortak: İş ortaklığı yapılan kişiler
+
+6. Kişi Arama ve Filtreleme:
+   - Üst kısımdaki arama kutusuna ad, e-posta veya şirket yazın
+   - Kategori filtresini kullanarak kişileri gruplandırın
+   - Tarih filtresi ile son eklenen kişileri görün
+
+7. Kişi Düzenleme:
+   - Kişi listesinde ilgili kişinin yanındaki "Düzenle" butonuna tıklayın
+   - Bilgileri güncelleyin ve "Güncelle" butonuna tıklayın
+
+8. Kişi Silme:
+   - Kişi listesinde ilgili kişinin yanındaki "Sil" butonuna tıklayın
+   - Onay penceresinde "Evet" diyerek silme işlemini tamamlayın
+   - DİKKAT: Silinen kişi geri alınamaz!
+
+9. Toplu İşlemler:
+   - Birden fazla kişiyi seçmek için checkbox'ları kullanın
+   - "Toplu E-posta Gönder" ile seçili kişilere mail atın
+   - "Toplu Kategori Değiştir" ile kategorileri güncelleyin
+
+10. İletişim Geçmişi:
+    - Kişi detay sayfasında "İletişim Geçmişi" sekmesini görün
+    - Yapılan aramalar, e-postalar ve notlar burada listelenir
+    - Yeni iletişim kaydı eklemek için "Yeni Kayıt" butonunu kullanın
+
+ÖNEMLİ NOTLAR:
+- E-posta adresleri sistem genelinde benzersiz olmalıdır
+- Telefon numaraları uluslararası formatta girilmelidir (+90...)
+- Kişi eklemeden önce arama yaparak mükerrer kayıt olmadığından emin olun
+- Düzenli olarak kişi bilgilerini güncelleyin
+- Kişi kategorilerini doğru seçin, raporlama için önemlidir
+
+HATA DURUMLARI:
+- "E-posta zaten kullanımda" hatası: Farklı e-posta adresi girin
+- "Zorunlu alan boş" hatası: Tüm zorunlu alanları doldurun
+- "Geçersiz telefon formatı" hatası: Telefon numarasını doğru formatta girin 

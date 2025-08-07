@@ -1,0 +1,132 @@
+CRM SİSTEMİ - TEKLİF EKLEME REHBERİ
+
+YENİ TEKLİF EKLEME İŞLEMİ:
+
+1. Ana Menüden Erişim:
+   - Sol menüden "Teklif Yönetimi" sekmesine tıklayın
+   - Veya üst menüden "Teklifler" butonuna tıklayın
+
+2. Yeni Teklif Ekleme:
+   - Teklif listesi sayfasında sağ üstteki "Yeni Teklif Ekle" butonuna tıklayın
+   - Veya kısayol olarak Ctrl+T tuş kombinasyonunu kullanın
+
+3. Teklif Bilgilerini Girme:
+   ZORUNLU ALANLAR:
+   - Teklif Başlığı: Hizmet/ürünün kısa açıklaması
+   - Müşteri: Teklif verilecek kişi veya şirket
+   - Teklif Kategorisi: Hizmet türü (Danışmanlık, Yazılım, Eğitim vb.)
+   - Teklif Tarihi: Teklifin hazırlandığı tarih
+   - Geçerlilik Süresi: Teklifin geçerli olduğu süre (gün sayısı)
+   - Toplam Tutar: Teklif edilen toplam fiyat
+
+   OPSİYONEL ALANLAR:
+   - Teklif Numarası: Otomatik veya manuel numara
+   - Ödeme Koşulları: Vade, taksit bilgileri
+   - Teslimat Süresi: Hizmet/ürün teslim süresi
+   - Garanti Bilgileri: Garanti süresi ve koşulları
+   - Özel Şartlar: Ek koşullar ve notlar
+   - Ekler: Teklif dosyaları ve belgeler
+
+4. Teklif Detayları:
+   HİZMET/ÜRÜN LİSTESİ:
+   - Her hizmet/ürün için ayrı satır
+   - Açıklama, miktar, birim fiyat
+   - İndirim oranları
+   - KDV hesaplamaları
+
+   FİYATLANDIRMA:
+   - Birim fiyatlar
+   - Toplam tutarlar
+   - İndirimler
+   - KDV hesaplamaları
+   - Net tutar
+
+5. Kaydetme İşlemi:
+   - Tüm bilgileri girdikten sonra "Kaydet" butonuna tıklayın
+   - Başarılı kayıt durumunda yeşil onay mesajı görünecek
+   - Teklif otomatik olarak aktif teklifler listesine eklenecek
+
+6. Teklif Durumları:
+   - Taslak: Henüz gönderilmemiş teklifler
+   - Gönderildi: Müşteriye iletilen teklifler
+   - İnceleniyor: Müşteri tarafından değerlendirilen
+   - Kabul: Onaylanan teklifler
+   - Red: Reddedilen teklifler
+   - Süresi Doldu: Geçerlilik süresi biten teklifler
+
+7. Teklif Düzenleme:
+   - Teklif listesinde ilgili teklifin yanındaki "Düzenle" butonuna tıklayın
+   - Bilgileri güncelleyin ve "Güncelle" butonuna tıklayın
+   - Değişiklikler anında sisteme yansıyacaktır
+
+8. Teklif Gönderme:
+   - Teklif detay sayfasında "Gönder" butonuna tıklayın
+   - E-posta şablonunu seçin veya özelleştirin
+   - Müşteri e-posta adresini kontrol edin
+   - "Gönder" butonuna tıklayarak teklifi iletilin
+
+9. Teklif Arama ve Filtreleme:
+   - Üst kısımdaki arama kutusuna başlık, müşteri veya numara yazın
+   - Kategori filtresini kullanarak teklifleri gruplandırın
+   - Durum filtresi ile taslak/gönderildi/kabul teklifleri ayırın
+   - Tarih filtresi ile son hazırlanan teklifleri görün
+   - Tutar filtresi ile belirli aralıktaki teklifleri filtreleyin
+
+10. Teklif Takibi:
+    - Teklif detay sayfasında "Takip" sekmesini görün
+    - Müşteri ile yapılan görüşmeler kaydedilir
+    - Sonraki adımlar planlanır
+    - Hatırlatıcılar ayarlanır
+
+11. Teklif İstatistikleri:
+    - Toplam teklif sayısı
+    - Kabul oranı
+    - Ortalama teklif tutarı
+    - Kategori bazında performans
+    - Müşteri bazında analiz
+
+12. Toplu İşlemler:
+    - Birden fazla teklifi seçmek için checkbox'ları kullanın
+    - "Toplu Durum Değiştir" ile teklifleri güncelleyin
+    - "Toplu E-posta Gönder" ile seçili teklifleri iletilin
+    - "Toplu Kopyala" ile benzer teklifler oluşturun
+
+13. Teklif Şablonları:
+    - Sık kullanılan teklif formatları
+    - Hazır şablonları kullanarak hızlı teklif hazırlama
+    - Şablon özelleştirme ve kaydetme
+    - Kategori bazında şablon seçimi
+
+14. Raporlama:
+    - Teklif performans raporları
+    - Kabul oranı analizi
+    - Kategori bazında başarı
+    - Müşteri bazında trend
+    - Aylık/yıllık karşılaştırmalar
+
+15. PDF Oluşturma:
+    - Teklifi PDF formatında dışa aktarma
+    - Profesyonel teklif formatı
+    - Şirket logosu ve bilgileri
+    - Otomatik numaralandırma
+
+ÖNEMLİ NOTLAR:
+- Teklif başlığı net ve açıklayıcı olmalıdır
+- Fiyat bilgileri güncel olmalıdır
+- Geçerlilik süresi makul olmalıdır
+- Ödeme koşulları net belirtilmelidir
+- Teklif detayları eksiksiz olmalıdır
+
+HATA DURUMLARI:
+- "Teklif başlığı boş" hatası: Başlık alanını doldurun
+- "Geçersiz tarih" hatası: Tarih formatını kontrol edin
+- "Toplam tutar hesaplama" hatası: Fiyat bilgilerini kontrol edin
+- "Müşteri seçilmedi" hatası: Müşteri bilgisini girin
+
+İPUÇLARI:
+- Teklifleri düzenli olarak güncelleyin
+- Müşteri geri bildirimlerini takip edin
+- Başarılı teklif formatlarını tekrar kullanın
+- Fiyatlandırma stratejinizi analiz edin
+- Teklif takibini düzenli yapın
+- Şablonları etkin kullanın 

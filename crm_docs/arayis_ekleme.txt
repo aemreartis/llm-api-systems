@@ -1,0 +1,120 @@
+CRM SİSTEMİ - ARAYIŞ EKLEME REHBERİ
+
+YENİ ARAYIŞ EKLEME İŞLEMİ:
+
+1. Ana Menüden Erişim:
+   - Sol menüden "Arayış Yönetimi" sekmesine tıklayın
+   - Veya üst menüden "Arayışlar" butonuna tıklayın
+
+2. Yeni Arayış Ekleme:
+   - Arayış listesi sayfasında sağ üstteki "Yeni Arayış Ekle" butonuna tıklayın
+   - Veya kısayol olarak Ctrl+A tuş kombinasyonunu kullanın
+
+3. Arayış Bilgilerini Girme:
+   ZORUNLU ALANLAR:
+   - Arayış Başlığı: İstenen hizmet/ürünün kısa açıklaması
+   - Arayış Sahibi: Arayışı yapan kişi veya şirket
+   - Arayış Kategorisi: Hizmet türü (İnsan Kaynakları, Teknoloji, Pazarlama vb.)
+   - Öncelik Seviyesi: Aciliyet durumu (Düşük, Orta, Yüksek, Kritik)
+   - Açıklama: Detaylı arayış açıklaması
+
+   OPSİYONEL ALANLAR:
+   - Bütçe Aralığı: Tahmini maliyet
+   - Lokasyon: Hizmet alınacak yer
+   - Son Tarih: Arayışın son geçerlilik tarihi
+   - İletişim Bilgileri: Arayış sahibinin iletişim detayları
+   - Ek Gereksinimler: Özel şartlar veya notlar
+   - Etiketler: Arama için anahtar kelimeler
+
+4. Arayış Detayları:
+   HİZMET TANIMI:
+   - İstenen hizmetin detaylı açıklaması
+   - Beklenen sonuçlar
+   - Çalışma koşulları
+   - Zaman çizelgesi
+
+   GEREKSİNİMLER:
+   - Teknik gereksinimler
+   - Deneyim seviyesi
+   - Sertifikalar
+   - Referanslar
+
+5. Kaydetme İşlemi:
+   - Tüm bilgileri girdikten sonra "Kaydet" butonuna tıklayın
+   - Başarılı kayıt durumunda yeşil onay mesajı görünecek
+   - Arayış otomatik olarak aktif arayışlar listesine eklenecek
+
+6. Arayış Durumları:
+   - Aktif: Açık olan arayışlar
+   - İnceleniyor: Değerlendirme aşamasında
+   - Teklif Alındı: Teklifler gelmeye başladı
+   - Kapalı: Tamamlanmış arayışlar
+   - İptal: İptal edilmiş arayışlar
+
+7. Arayış Düzenleme:
+   - Arayış listesinde ilgili arayışın yanındaki "Düzenle" butonuna tıklayın
+   - Bilgileri güncelleyin ve "Güncelle" butonuna tıklayın
+   - Değişiklikler anında sisteme yansıyacaktır
+
+8. Arayış Kapatma/Açma:
+   - Aktif arayışları kapatmak için "Kapat" butonunu kullanın
+   - Kapalı arayışları tekrar açmak için "Aktif Et" butonunu kullanın
+   - Arayışı iptal etmek için "İptal Et" butonunu kullanın
+
+9. Arayış Arama ve Filtreleme:
+   - Üst kısımdaki arama kutusuna başlık, kategori veya arayış sahibi yazın
+   - Kategori filtresini kullanarak arayışları gruplandırın
+   - Öncelik filtresi ile acil arayışları önce görün
+   - Durum filtresi ile aktif/kapalı arayışları ayırın
+   - Tarih filtresi ile son eklenen arayışları görün
+
+10. Teklif Yönetimi:
+    - Arayış detay sayfasında "Teklifler" sekmesini görün
+    - Gelen teklifleri listeleyin ve değerlendirin
+    - Teklif durumlarını güncelleyin (İncelendi, Kabul, Red, Görüşme)
+    - Teklif sahiplerine geri bildirim gönderin
+
+11. Arayış İstatistikleri:
+    - Arayış görüntülenme sayısı
+    - Teklif sayısı
+    - Ortalama teklif süresi
+    - Başarı oranı analizi
+
+12. Toplu İşlemler:
+    - Birden fazla arayışı seçmek için checkbox'ları kullanın
+    - "Toplu Durum Değiştir" ile arayışları kapatın/aktif edin
+    - "Toplu E-posta Gönder" ile seçili arayışları duyurun
+    - "Toplu Kopyala" ile benzer arayışlar oluşturun
+
+13. Arayış Takibi:
+    - Arayış detay sayfasında "Takip" sekmesini görün
+    - Yapılan aramalar ve görüşmeler kaydedilir
+    - Sonraki adımlar planlanır
+    - Hatırlatıcılar ayarlanır
+
+14. Raporlama:
+    - Arayış performans raporları
+    - Kategori bazında analiz
+    - Başarı oranları
+    - Trend analizi
+
+ÖNEMLİ NOTLAR:
+- Arayış başlığı net ve anlaşılır olmalıdır
+- Bütçe bilgisi girilirken "Gizli" seçeneği kullanılabilir
+- Son tarih belirtilmelidir
+- Arayış açıklaması detaylı ve profesyonel olmalıdır
+- Öncelik seviyesi doğru belirlenmelidir
+
+HATA DURUMLARI:
+- "Arayış başlığı boş" hatası: Başlık alanını doldurun
+- "Geçersiz tarih" hatası: Tarih formatını kontrol edin
+- "Karakter sınırı" hatası: Açıklama metnini kısaltın
+- "Zorunlu alan boş" hatası: Tüm zorunlu alanları doldurun
+
+İPUÇLARI:
+- Arayışları düzenli olarak güncelleyin
+- Teklif sürelerini takip edin
+- Teklif sahiplerine hızlı geri bildirim verin
+- Arayış performansını analiz edin
+- Başarılı arayış formatlarını tekrar kullanın
+- Arayış takibini düzenli yapın 

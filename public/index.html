@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><title>CRM Yardım Botu</title></head>
+<body>
+<h2>CRM Yardım Botu</h2>
+<textarea id="chatlog" rows="15" cols="60" readonly></textarea><br>
+<input id="user_input" placeholder="Bir soru yaz..." />
+<button onclick="send()">Gönder</button>
+
+<script>
+  async function send() {
+    const input = document.getElementById("user_input").value;
+    const res = await fetch("/chat", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({question: input})
+    });
+    const data = await res.json();
+    document.getElementById("chatlog").value += "Sen: " + input + "\nBot: " + data.response + "\n\n";
+    document.getElementById("user_input").value = "";
+  }
+</script>
+</body>
+</html>

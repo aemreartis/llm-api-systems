@@ -1,0 +1,145 @@
+CRM SİSTEMİ - OFİSE KATILMA REHBERİ
+
+OFİSE KATILMA VE TAKIM YÖNETİMİ:
+
+1. Ana Menüden Erişim:
+   - Sol menüden "Takım Yönetimi" sekmesine tıklayın
+   - Veya üst menüden "Ofis" butonuna tıklayın
+   - Veya "Takım Üyeleri" bölümüne gidin
+
+2. Yeni Üye Ekleme:
+   - Takım listesi sayfasında sağ üstteki "Yeni Üye Ekle" butonuna tıklayın
+   - Veya kısayol olarak Ctrl+M tuş kombinasyonunu kullanın
+   - Veya "Davet Gönder" butonunu kullanın
+
+3. Üye Bilgilerini Girme:
+   ZORUNLU ALANLAR:
+   - Ad Soyad: Üyenin tam adı
+   - E-posta: Geçerli e-posta adresi (benzersiz olmalı)
+   - Telefon: İletişim telefon numarası
+   - Pozisyon: İş unvanı (Satış Temsilcisi, Müdür vb.)
+   - Departman: Çalıştığı bölüm (Satış, Pazarlama, Teknoloji vb.)
+
+   OPSİYONEL ALANLAR:
+   - Profil Fotoğrafı: Üye fotoğrafı
+   - Doğum Tarihi: Kişisel bilgi
+   - İşe Başlama Tarihi: İşe giriş tarihi
+   - Maaş Bilgisi: Ücret bilgisi (yönetici görünümü)
+   - Yetki Seviyesi: Sistem erişim yetkileri
+   - Notlar: Ek bilgiler
+
+4. Yetki Seviyeleri:
+   YÖNETİCİ:
+   - Tüm sisteme tam erişim
+   - Üye ekleme/silme yetkisi
+   - Raporlama ve analiz
+   - Sistem ayarları
+
+   SÜPERVİZÖR:
+   - Takım üyelerini yönetme
+   - Raporlama erişimi
+   - Proje yönetimi
+   - Müşteri yönetimi
+
+   ÜYE:
+   - Kendi müşterilerini yönetme
+   - Sınırlı raporlama
+   - Dosya yükleme
+   - Temel CRM işlemleri
+
+   STAJYER:
+   - Sadece görüntüleme
+   - Sınırlı işlem yetkisi
+   - Mentor gözetimi
+
+5. Kaydetme İşlemi:
+   - Tüm bilgileri girdikten sonra "Kaydet" butonuna tıklayın
+   - Başarılı kayıt durumunda yeşil onay mesajı görünecek
+   - Üye otomatik olarak takım listesine eklenecek
+   - Davet e-postası otomatik olarak gönderilecek
+
+6. Üye Durumları:
+   - Aktif: Çalışan üyeler
+   - İnaktif: İşten ayrılmış üyeler
+   - Beklemede: Davet gönderilmiş ama henüz katılmamış
+   - Askıya Alınmış: Geçici olarak devre dışı
+
+7. Üye Düzenleme:
+   - Takım listesinde ilgili üyenin yanındaki "Düzenle" butonuna tıklayın
+   - Bilgileri güncelleyin ve "Güncelle" butonuna tıklayın
+   - Yetki seviyesini değiştirin
+
+8. Üye Silme/Devre Dışı Bırakma:
+   - Takım listesinde ilgili üyenin yanındaki "Sil" butonuna tıklayın
+   - Onay penceresinde "Evet" diyerek silme işlemini tamamlayın
+   - Veya "Devre Dışı Bırak" seçeneğini kullanın
+   - DİKKAT: Silinen üye geri alınamaz!
+
+9. Takım Arama ve Filtreleme:
+   - Üst kısımdaki arama kutusuna ad, e-posta veya pozisyon yazın
+   - Departman filtresini kullanarak üyeleri gruplandırın
+   - Yetki seviyesi filtresi ile yetkileri ayırın
+   - Durum filtresi ile aktif/inaktif üyeleri görün
+
+10. Takım Organizasyonu:
+    - Departman bazında gruplandırma
+    - Hiyerarşik yapı (Müdür -> Süpervizör -> Üye)
+    - Proje bazında takım oluşturma
+    - Geçici takım atamaları
+
+11. Takım İletişimi:
+    - İç mesajlaşma sistemi
+    - Toplu e-posta gönderimi
+    - Bildirim sistemi
+    - Takvim paylaşımı
+
+12. Takım Performansı:
+    - Bireysel performans metrikleri
+    - Takım bazında analiz
+    - Hedef takibi
+    - Başarı oranları
+
+13. Toplu İşlemler:
+    - Birden fazla üyeyi seçmek için checkbox'ları kullanın
+    - "Toplu E-posta Gönder" ile seçili üyelere mail atın
+    - "Toplu Yetki Değiştir" ile yetkileri güncelleyin
+    - "Toplu Departman Değiştir" ile departmanları güncelleyin
+
+14. Takım Raporları:
+    - Üye sayısı ve dağılımı
+    - Departman bazında analiz
+    - Performans karşılaştırması
+    - Yetki seviyesi dağılımı
+
+15. Güvenlik ve Erişim:
+    - Şifre politikaları
+    - İki faktörlü doğrulama
+    - Oturum yönetimi
+    - Erişim logları
+
+16. Eğitim ve Onboarding:
+    - Yeni üye oryantasyonu
+    - Sistem kullanım eğitimi
+    - Video tutorial'lar
+    - Sık sorulan sorular
+
+ÖNEMLİ NOTLAR:
+- E-posta adresleri sistem genelinde benzersiz olmalıdır
+- Yetki seviyeleri dikkatli atanmalıdır
+- Üye bilgileri düzenli güncellenmelidir
+- Güvenlik politikalarına uyulmalıdır
+- Takım organizasyonu net olmalıdır
+
+HATA DURUMLARI:
+- "E-posta zaten kullanımda" hatası: Farklı e-posta adresi girin
+- "Yetki çakışması" hatası: Yetki seviyesini kontrol edin
+- "Zorunlu alan boş" hatası: Tüm zorunlu alanları doldurun
+- "Geçersiz telefon formatı" hatası: Telefon numarasını doğru formatta girin
+
+İPUÇLARI:
+- Yeni üyeler için oryantasyon planı hazırlayın
+- Düzenli performans değerlendirmesi yapın
+- Takım iletişimini güçlendirin
+- Yetki seviyelerini periyodik gözden geçirin
+- Güvenlik eğitimleri düzenleyin
+- Takım ruhunu geliştirin 
