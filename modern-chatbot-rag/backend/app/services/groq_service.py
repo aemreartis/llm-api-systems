@@ -12,7 +12,7 @@ class GroqService:
     """Service for interacting with Groq API as a free alternative to DeepSeek"""
     
     def __init__(self):
-        self.api_key = os.getenv("GROQ_API_KEY", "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")  # Free key from original project
+        self.api_key = os.getenv("GROQ_API_KEY", "your_groq_api_key_here")  # Free key from original project
         self.base_url = "https://api.groq.com/openai/v1"
         self.model = "llama-3.1-8b-instant"  # Free fast model
         self.max_tokens = 2048

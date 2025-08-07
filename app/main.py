@@ -8,7 +8,7 @@ from groq import Groq
 
 # Environment variables
 os.environ["TOKENIZERS_PARALLELISM"] = "false"  # Tokenizers uyarısını önle
-GROQ_API_KEY = os.getenv("GROQ_API_KEY", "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")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "your_groq_api_key_here")
 
 # Groq client'ı başlat
 groq_client = Groq(api_key=GROQ_API_KEY)
